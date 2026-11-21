@@ -1,0 +1,503 @@
+<div class="ae-newsletter-shell">
+<style>
+.ae-newsletter-shell{
+  --bg: #292929;
+  --gold: #edb713;
+  
+  --yellow: #edb713;
+  --text: #ffffff;
+  --text-muted: #cccccc;
+  --black: #000000;
+}
+.ae-newsletter-shell *{ box-sizing: border-box; }
+.ae-newsletter-shell{
+  margin: 0;
+  background: #1a1a1a;
+  font-family: 'Poppins', Helvetica, Arial, sans-serif;
+  color: #ffffff;
+  line-height: 1.55;
+  font-weight: 400;
+}
+.ae-newsletter-shell .newsletter{
+  max-width: 600px;
+  margin: 6px auto 40px auto;
+  background: #292929;
+  border: 1px solid #111;
+}
+.ae-newsletter-shell .browser-link{ padding: 12px 24px; text-align: right; font-size: 11px; }
+.ae-newsletter-shell .browser-link a{ color: #cccccc; text-decoration: underline; }
+
+.ae-newsletter-shell .logo-block{ text-align: center; padding: 8px 24px 24px 24px; }
+.ae-newsletter-shell .logo-block img{ display: inline-block; max-width: 100%; width: 520px; height: auto; }
+
+.ae-newsletter-shell .hero{
+  background: #000;
+  color: rgba(255,255,255,0.4);
+  text-align: center;
+  border-top: 1px solid #000;
+  border-bottom: 1px solid #000;
+  padding: 0;
+  line-height: 0;
+}
+.ae-newsletter-shell .hero img{ display: block; width: 100%; height: auto; }
+.ae-newsletter-shell .hero-caption{
+  padding: 20px 32px 0 32px;
+  font-size: 14px;
+  color: #ffffff;
+  font-style: italic;
+  text-align: center;
+  line-height: 1.45;
+}
+
+
+.ae-newsletter-shell .hero-carousel{
+  margin: 0;
+  background-color: #000;
+  border-top: 1px solid #000;
+  border-bottom: 1px solid #000;
+  line-height: 0;
+  position: relative;
+}
+.ae-newsletter-shell .hero-carousel img.hero-carousel-fallback{
+  
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.ae-newsletter-shell .hero-carousel div.hero-carousel-slide-sN{
+  
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  opacity: 0;
+}
+.ae-newsletter-shell .hero-carousel div.hero-carousel-slide-sN.s1{
+  
+  opacity: 1;
+}
+.ae-newsletter-shell .hero-carousel .hero-carousel-captions{
+  position: relative;
+  min-height: 0;
+  line-height: 1.45;
+}
+.ae-newsletter-shell .hero-carousel .hero-carousel-caption{
+  display: block;
+  font-size: 12px;
+  color: rgba(255,255,255,0.85);
+  padding: 8px 16px 12px 16px;
+  text-align: left;
+  font-style: italic;
+  background: #000;
+  
+}
+.ae-newsletter-shell .hero-carousel .hero-carousel-caption + .hero-carousel-caption{
+  margin-top: 0;
+}
+
+@media screen and (-webkit-min-device-pixel-ratio: 0), screen and (min-resolution: 0.001dpcm) {
+  .ae-newsletter-shell .hero-carousel img.hero-carousel-fallback{
+    
+    visibility: hidden;
+  }
+  .ae-newsletter-shell .hero-carousel .hero-carousel-caption + .hero-carousel-caption{
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    opacity: 0;
+  }
+}
+
+.ae-newsletter-shell .menu{ padding: 30px 32px 22px 32px; background: #292929; }
+.ae-newsletter-shell .menu-intro{ font-size: 14px; color: #ffffff; margin: 0 0 16px 0; }
+.ae-newsletter-shell .menu ul{ margin: 0; padding-left: 22px; }
+.ae-newsletter-shell .menu li{ margin: 7px 0; font-size: 14px; color: #ffffff; }
+.ae-newsletter-shell .menu li strong{ color: #edb713; font-weight: 700; }
+.ae-newsletter-shell .menu li a, .ae-newsletter-shell .menu li a:link, .ae-newsletter-shell .menu li a:visited, .ae-newsletter-shell .menu li a:hover, .ae-newsletter-shell .menu li a:active{ color: inherit; text-decoration: none; }
+
+.ae-newsletter-shell .divider{ border-top: 1px solid #edb713; margin: 16px 32px; opacity: 0.6; }
+
+
+.ae-newsletter-shell .timeline-img{ display: block; width: 100%; height: auto; margin: 0 0 20px 0; }
+
+
+.ae-newsletter-shell .timeline-fallback{
+  display: block;
+  width: 100%;
+  margin: 0 0 20px 0;
+  line-height: 0;
+}
+.ae-newsletter-shell .timeline-fallback svg{
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.ae-newsletter-shell .block{ padding: 26px 32px 28px 32px; }
+.ae-newsletter-shell .block .subtitle{
+  color: #edb713;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin: 0 0 6px 0;
+  line-height: 1.25;
+}
+.ae-newsletter-shell .block h2{
+  color: #edb713;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 0 18px 0;
+  line-height: 1.18;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.ae-newsletter-shell .block h3{
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  margin: -8px 0 16px 0;
+  line-height: 1.3;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.ae-newsletter-shell .block h4{
+  color: #cccccc;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 0 0 14px 0;
+  line-height: 1.35;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.ae-newsletter-shell .block blockquote{
+  margin: 0 0 14px 0;
+  padding: 10px 16px;
+  border-left: 3px solid rgba(237, 183, 19, 0.6);
+  background: rgba(255, 255, 255, 0.03);
+  color: #ffffff;
+  font-size: 15px;
+  font-style: italic;
+  line-height: 1.5;
+}
+.ae-newsletter-shell .block blockquote p{ margin: 0 0 8px 0; }
+.ae-newsletter-shell .block blockquote p:last-child{ margin-bottom: 0; }
+.ae-newsletter-shell .block p{ margin: 0 0 14px 0; font-size: 15px; color: #ffffff; }
+
+.ae-newsletter-shell .block p.spacer{ margin: 0 0 14px 0; line-height: 1.55; font-size: 15px; }
+.ae-newsletter-shell .block p a, .ae-newsletter-shell .block p a:link, .ae-newsletter-shell .block p a:visited, .ae-newsletter-shell .block p a:hover, .ae-newsletter-shell .block p a:active, .ae-newsletter-shell .block li a, .ae-newsletter-shell .block li a:link, .ae-newsletter-shell .block li a:visited, .ae-newsletter-shell .block li a:hover, .ae-newsletter-shell .block li a:active{ color: #edb713; text-decoration: underline; }
+
+.ae-newsletter-shell .cta{
+  display: inline-block;
+  background: #edb713;
+  color: #000000 !important;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 10px 25px;
+  border-radius: 0;
+  margin: 16px 0 0 0;
+  letter-spacing: 0.02em;
+  line-height: 1.25;
+}
+.ae-newsletter-shell .cta-row{ text-align: center; }
+
+.ae-newsletter-shell .opener .subtitle{ color: #edb713; }
+.ae-newsletter-shell .opener h2{ color: #edb713; }
+.ae-newsletter-shell .opener .sign-off{
+  margin-top: 22px;
+  color: #edb713;
+  line-height: 1.4;
+  font-style: italic;
+}
+
+
+.ae-newsletter-shell .section-band-img{ padding: 10px 20px; line-height: 0; }
+.ae-newsletter-shell .section-band-img img{ display: block; width: 100%; height: auto; }
+
+.ae-newsletter-shell .shop-2up{ display: table; width: 100%; table-layout: fixed; border-spacing: 0; }
+.ae-newsletter-shell .shop-2up .col{ display: table-cell; vertical-align: top; padding: 10px 20px; }
+.ae-newsletter-shell .shop-2up .col a{ display: block; line-height: 0; text-decoration: none; }
+.ae-newsletter-shell .shop-2up .col img{ display: block; width: 100%; height: auto; }
+
+.ae-newsletter-shell .shop-heading{ padding: 0 24px; }
+.ae-newsletter-shell .shop-heading h2{
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 0 6px 0;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0;
+  font-family: arial, helvetica, sans-serif;
+}
+.ae-newsletter-shell .shop-heading p{
+  color: #ffffff;
+  font-size: 16px;
+  margin: 0 0 12px 0;
+  line-height: 1;
+  font-family: arial, helvetica, sans-serif;
+}
+
+.ae-newsletter-shell .full-img{ padding: 10px 20px; line-height: 0; }
+.ae-newsletter-shell .full-img a, .ae-newsletter-shell .full-img > img{ display: block; line-height: 0; }
+.ae-newsletter-shell .full-img img{ display: block; width: 100%; height: auto; }
+
+.ae-newsletter-shell .social-row{
+  text-align: center;
+  padding: 16px 20px 20px 20px;
+  background: #292929;
+}
+.ae-newsletter-shell .social-row a{ display: inline-block; margin: 0 4px; text-decoration: none; }
+.ae-newsletter-shell .social-row img{ width: 25px; height: 25px; vertical-align: middle; border-radius: 3px; }
+
+.ae-newsletter-shell .contact-band{ padding: 4px 32px 4px 32px; }
+.ae-newsletter-shell .contact-row{ display: table; width: 100%; table-layout: fixed; }
+.ae-newsletter-shell .contact-row .col{ display: table-cell; vertical-align: top; padding: 0 8px; }
+.ae-newsletter-shell .contact-row .col-video{ width: 50%; }
+.ae-newsletter-shell .contact-row .col-text{ width: 50%; }
+.ae-newsletter-shell .contact-row .col-video a{ display: block; position: relative; line-height: 0; }
+.ae-newsletter-shell .contact-row .col-video img{ display: block; width: 100%; height: auto; }
+.ae-newsletter-shell .play-overlay{
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.ae-newsletter-shell .play-overlay span{
+  display: inline-block;
+  padding: 6px 15px;
+  background: rgba(0, 173, 239, 1);
+  border-radius: 6px;
+  position: relative;
+  line-height: 0;
+}
+.ae-newsletter-shell .play-overlay span::after{
+  content: "";
+  display: inline-block;
+  border-style: solid;
+  border-width: 9px 0 9px 18px;
+  border-color: transparent transparent transparent #ffffff;
+  vertical-align: middle;
+}
+.ae-newsletter-shell .contact-row h3{
+  color: #edb713;
+  font-size: 14px;
+  margin: 0 0 12px 0;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.ae-newsletter-shell .contact-row p{ font-size: 13px; margin: 0 0 10px 0; color: #ffffff; line-height: 1.5; }
+.ae-newsletter-shell .contact-row a.tel{ color: #edb713; text-decoration: underline; }
+
+.ae-newsletter-shell .map-row{ padding: 20px 32px 0 32px; line-height: 0; }
+.ae-newsletter-shell .map-row img{ display: block; width: 100%; height: auto; }
+
+.ae-newsletter-shell .footer{
+  padding: 20px 24px 24px 24px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #cccccc;
+  font-family: arial, helvetica, sans-serif;
+}
+.ae-newsletter-shell .footer p{ margin: 0 0 10px 0; }
+.ae-newsletter-shell .footer a{ color: #cccccc; text-decoration: underline; }
+.ae-newsletter-shell .footer .legal{ color: #cccccc; font-size: 14px; }
+
+</style>
+<div style="font-family:Roboto, Arial;font-size:14px">
+
+<div style="display:none;font-size:1px;color:#ffffff;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden">PLUS fly pole workshops now on 5th Dec</div>
+
+<div class="newsletter"><div class="browser-link"><a href="#">View this email in browser</a></div><div class="logo-block"><img src="/assets/images/newsletter/roots-show-nearly-ready/img-01.png" alt="Aerial Edge, Glasgow" width="520"></div>
+
+<div class="block opener" id="opener">
+  
+  <h2>DANCING BY THE KETTLE</h2>
+  <h3>HOW SHOW CREATION GETS UNDER YOUR SKIN</h3><p>It's a week before our next show, so the music will start to stay with us long after we've left the building. The same refrains come through the sound system so often that people who aren't even in the show will be doing the eight counts while filling the kettle at home.</p><p>For the performers, these run-throughs are about more than rehearsing their own acts. They are learning who needs to be where and when, how to change rigging as seamlessly as possible, how one piece flows into the next. They're turning a learning process into pathways that are familiar to their minds and bodies so that there's less thinking and more flowing.</p><p>It's a process that you will be engaged in too, in some aspect of your life if not circus. At first, every new skill takes concentration. Then, with practice, something shifts. Your body and mind start to recognise the patterns and things that once seemed impossibly complicated can become second nature.</p><p>Progress isn't just about doing something new. Sometimes it's realising how far you've come since something once felt difficult.</p><p>So come next Saturday to <em>These Roots of Ours</em> and see what happens when all that learning comes together as one group in a show they've created between them, under the direction of Michelle Ross.</p><p><em>These Roots of Ours</em> is a great night's entertainment, of course, but it's also a chance to see what's possible when people give themselves permission to learn, practise and surprise themselves. You might leave feeling inspired to do a little surprising yourself.</p><p>Mark Gibson<br>Aerial Edge Founder</p>
+  
+</div>
+<div class="divider"></div>
+<div class="menu"><p class="menu-intro">To make life easier, you can use this menu to go direct to articles. Above each section, you'll find a timeline of relevant dates, and there are direct booking links throughout.</p><ul><li><a href="#block-shows"><strong>Shows:</strong> GROUP PROJECT THAT ACTUALLY WORKS</a></li><li><a href="#block-shows-f024b6"><strong>Shows:</strong> STORY TIME, WITH STAKES</a></li><li><a href="#block-workshops"><strong>Workshops:</strong> FOUR WAYS UP BEFORE TEATIME</a></li><li><a href="#block-youth"><strong>Youth Circus:</strong> PRACTISE YOUR LINE EARLY</a></li><li><a href="#block-classes"><strong>Classes:</strong> UPSIDE DOWN, EVERYONE LOOKS FINE</a></li><li><a href="#block-classes-74069d"><strong>Classes:</strong> SWING SOONER ON MONDAYS</a></li><li><a href="#section-shop"><strong>Store:</strong> Buy clothing, gift vouchers and Pay It Forward</a></li><li><a href="#section-services"><strong>Our services for you</strong></a></li><li><a href="#section-contact"><strong>Contact us</strong></a></li></ul></div><div class="divider"></div>
+<img class="timeline-img" id="section-shows" src="/assets/images/newsletter/roots-show-nearly-ready/img-02.png" alt="GROUP PROJECT THAT ACTUALLY WORKS timeline">
+<div class="hero"><img src="/assets/images/newsletter/roots-show-nearly-ready/img-03.jpg" alt="GROUP PROJECT THAT ACTUALLY WORKS"></div>
+<div class="block shows" id="block-shows">
+  
+  <h2>GROUP PROJECT THAT ACTUALLY WORKS</h2>
+  <h3>UNEXPECTED OUTCOMES FROM SHOW CREATION</h3><p>We all have our own experience of group projects. The division of labour, the different ideas, the bossyboots who takes over, the dodger who disappears...there's plenty of potential to make your eyes roll.</p><p>The creation of our circus shows is a group project that hopefully works for everyone. Judge the outcome for yourself when <em>These Roots of Ours</em> is staged next Saturday.</p><p>Some workplaces put extensive effort into building the perfect team for optimal outcomes. There are psychometric personality tests and skills assessments using elaborate theories about getting the right mix of people in the room.</p><p>At Aerial Edge, our approach is less scientific but still celebrates optimal outcomes. People who join our Foundation Course or Professional Development Programme, in all their glorious variety, get to make a show together (that's the recruitment for group project in this scenario).</p><p>Everyone brings their own skills, ideas and ways of working. And because the finished show has to become something bigger than a collection of individual acts, it takes listening, adapting, making space for other people and occasionally accepting that your brilliant idea might work better with a little adjustment, or might be best saved for a different performance.</p><p>Along the way, you might discover some different aspects of yourself. Perhaps you're more of a Thinker than you'd thought, less of a Protagonist and a bit more of a Mediator. The person you assumed was the Entertainer might turn out to be an unexpected Architect. There's more to all of us than a personality profile can capture.</p><p><strong>CIRCUS IS TEAM-BUILDING</strong></p><p>And yes, we can do office team-building days in the circus setting! Email <a href="mailto:info@contact.aerialedge.co.uk" target="_blank" rel="noopener">info@contact.aerialedge.co.uk</a> for prices. Circus training has a way of bringing out all kinds of talents, and occasionally revealing that the person who never previously volunteered for anything steps forward for an adventurous role.</p><p>In order to make something brilliant as a group, you don't need to fill the room with people who have been professionally engineered to work well together. You need to find ways to make different people work together. You get to discover what they can make together when they aren't the scientifically approved composition of personality types.</p><p>That task, and delight, has fallen to Director Michelle Ross, as the students have been turning their individual performances into their ensemble show, <em>These Roots of Ours</em>.</p><p>It's a production that belongs to the whole group. And as part of the wider Aerial Edge circus community, you're invited to see it. From your seat in the audience, you're part of what they've created, too. And who knows? You might discover something about yourself as you reflect on the experience.</p><p><em><strong>These Roots of Ours</strong></em><br>Saturday 28th November | 8pm<br>£15, £10 concession, £5 child</p>
+  <div class="cta-row"><a class="cta" href="https://api.aerialedge.co.uk/email-tracking/41977857040?contactId={{contact.id}}&amp;date=2026-11-28&amp;utm_source=email&amp;utm_medium=email marketing" target="_blank" rel="noopener noreferrer">Book your seat: book here</a></div>
+</div>
+<div class="divider"></div>
+
+
+<div class="hero"><img src="/assets/images/newsletter/roots-show-nearly-ready/img-04.jpg" alt="STORY TIME, WITH STAKES"></div>
+<div class="block shows" id="block-shows-f024b6">
+  
+  <h2>STORY TIME, WITH STAKES</h2>
+  <h3>CHAOS COLLECTIVE'S FAMILY SHOW NEEDS THE AUDIENCE'S HELP WITH A TALE</h3><p>Anyone who has read a bedtime story knows it is an audition. The critic is small, astute, and demands to know whether you could do the voice properly this time.</p><p>We're sharing our space with Chaos Collective so you can enjoy different kinds of shows, and the first one features Queen Miseranda, who has the same critical approach as a pre-schooler at bedtime, and a bigger appetite.</p><p>In <em>Down The Hatch!</em>, story time is serious. If the Queen doesn't like the tale, she gobbles up the people who told it.</p><p>So the servants need help to find a tale that will satisfy her, and the help is you.</p><p>The audience will be Queen Miseranda's new servants on their training day. The question is who gets swallowed up and why.</p><p>It's an alternative Christmas show made for all ages, with adult, child and family tickets, a pay-what-you-can option and some free places too.</p><p>If you've ever been talked into one more chapter, you've already had the training to be in this audience.</p><p><strong><em>Down The Hatch!</em></strong> by Chaos Collective<br>Saturday 19th December | 1pm-2pm<br>£14 adults, £10 children (under 16), £38 family (two adults and two children, or one adult and three children); pay what you can; free tickets</p>
+  <div class="cta-row"><a class="cta" href="https://api.aerialedge.co.uk/email-tracking/655e5bde601?contactId={{contact.id}}&amp;utm_source=email&amp;utm_medium=email marketing" target="_blank" rel="noopener noreferrer">Come to storytime: book here</a></div>
+</div>
+<div class="divider"></div>
+
+<img class="timeline-img" id="section-workshops" src="/assets/images/newsletter/roots-show-nearly-ready/img-05.png" alt="FOUR WAYS UP BEFORE TEATIME timeline">
+<div class="hero"><img src="/assets/images/newsletter/roots-show-nearly-ready/img-06.jpg" alt="FOUR WAYS UP BEFORE TEATIME"></div>
+<div class="block workshops" id="block-workshops">
+  
+  <h2>FOUR WAYS UP BEFORE TEATIME</h2>
+  <h3>ELKE'S FLY POLE WORKSHOPS NOW ON 5 DECEMBER</h3><p>Elke's fly pole workshops have a new date! The four sessions originally planned for today will now take place on Saturday 5th December, with exactly the same times, levels and prices. So if you'd been eyeing up a session, there's still time to get yourself booked in.</p><p>And there's something for almost every stage of your relationship with being upside down.</p><p>At 10am come the advanced people with three years on a pole, who can tell an ayesha from an iguana without looking either up. At 11.30am the intermediates arrive, with inverts they trust and a spirit of adventure.</p><p>The 1.30pm group workshop brings three or four people together on one pole, sharing the space, the skills and body parts for others to sit on.</p><p>Finally, at 3pm, it's the beginners' turn. No previous fly pole experience needed to enjoy the opportunity to go upside down but no pressure to do it. It could be just some gentle climbing and a chance to discover what this rather unusual apparatus can do.</p><p><strong>A NOTE ABOUT BOOKINGS:</strong> If you were booked onto a session on 21st November, that booking has been cancelled and won't automatically transfer. You'll need to make a fresh booking for 5th December. All four sessions are open for booking now.</p><p>Questions? Email <a href="mailto:info@contact.aerialedge.co.uk" target="_blank" rel="noopener">info@contact.aerialedge.co.uk</a> or text 07414 438 501 (before 5pm).</p><p><strong>Fly pole workshops with Elke Bucher</strong><br>Saturday 5th December (moved from Saturday 21st November) | 10am Advanced, 11.30am Intermediate, 1.30pm Group, 3pm Beginners, each 90 minutes<br>£25 or £17 on an 8-class pass</p>
+  <div class="cta-row"><a class="cta" href="https://api.aerialedge.co.uk/email-tracking/99dc404432d?contactId={{contact.id}}&amp;startdate=2026-11-30&amp;enddate=2026-12-06&amp;instructors=165283&amp;date=2026-12-05&amp;utm_source=email&amp;utm_medium=email marketing" target="_blank" rel="noopener noreferrer">Choose your opening: book again here</a></div>
+</div>
+<div class="divider"></div>
+
+<img class="timeline-img" id="section-youth" src="/assets/images/newsletter/roots-show-nearly-ready/img-07.png" alt="PRACTISE YOUR LINE EARLY timeline">
+<div class="hero"><img src="/assets/images/newsletter/roots-show-nearly-ready/img-08.jpg" alt="PRACTISE YOUR LINE EARLY"></div>
+<div class="block youth" id="block-youth">
+  
+  <h2>PRACTISE YOUR LINE EARLY</h2>
+  <h3>WHAT TO SAY TO A CHILD WHO HAS JUST PERFORMED</h3><p>At the end of every match or recital, a child looks up and finds a grown-up already crossing the floor with a sentence. Most of us don't know what that sentence is going to be until we hear ourselves say it.</p><p>Perhaps it's worth a little thought before the Youth Circus pre-Christmas showing.</p><p>In a 2011 <a href="https://api.aerialedge.co.uk/email-tracking/454d6388f18?contactId={{contact.id}}&amp;utm_source=email&amp;utm_medium=email marketing" target="_blank" rel="noopener">study</a> from Swansea University, researchers asked a group of girls averaging 13 years old what they wanted to hear from their parents after a sports match. One finding was particularly useful: specific praise landed better than general verdicts.</p><p>"You made some really good saves" was more welcome than simply "you were great", especially after a game that hadn't gone well. Constructive criticism was fine too, provided it was wrapped in something positive. And some girls preferred a little breathing space before the post-match analysis began.</p><p>It's a small study, involving girls playing team sports rather than circus, so we're not going to pretend it provides a universal formula. But the idea of noticing something specific is worth borrowing.</p><p>And here's another thought: why should that encouragement come only from parents?</p><p>You might notice a particularly brave attempt, a lovely controlled landing, someone remembering a tricky sequence or simply the determination to have another go after something didn't work first time.</p><p>If you get the opportunity, tell them what you noticed. A specific compliment from another grown-up can be a lovely thing to take home. And if you're not sure whether to approach, you can always pass the compliment on to their grown-up.</p><p>On Sunday 13th December, all four Youth Circus classes and Little Circus Stars perform at 12pm. Seats open from 11.50am, and afterwards there are circus stations where friends and family can have a go at some arts themselves.</p><p>So you have some time to practise your line. You never know whose day you might make. And if you have a go at circus school yourself, maybe someone will make your day by noticing what you did well.</p><p><strong>Youth Christmas Showing</strong><br>Sunday 13th December | 12pm<br>Performers arrive 10am; Little Circus Stars practice 11.30am; audience from 11.50am</p><p><strong>Youth Circus</strong><br>Sundays 10am and 11.30am (ages 7-13), 1pm (ages 13-18) ; Wednesdays 5.30pm (ages 7-18)<br>£48 a month</p><p><strong>Youth Flying Trapeze</strong><br>Mondays 6pm<br>£17 with an 8-class pass or £25 drop-in</p><p><strong>Little Circus Stars</strong><br>Mondays 5pm-6pm (ages 1-6)<br>£32 a month</p>
+  <div class="cta-row"><a class="cta" href="https://api.aerialedge.co.uk/email-tracking/a924081dcae?contactId={{contact.id}}&amp;utm_source=email&amp;utm_medium=email marketing" target="_blank" rel="noopener noreferrer">Join the line-up: book in here</a></div>
+</div>
+<div class="divider"></div>
+
+<img class="timeline-img" id="section-classes" src="/assets/images/newsletter/roots-show-nearly-ready/img-09.png" alt="UPSIDE DOWN, EVERYONE LOOKS FINE timeline">
+<div class="hero"><img src="/assets/images/newsletter/roots-show-nearly-ready/img-10.jpg" alt="UPSIDE DOWN, EVERYONE LOOKS FINE"></div>
+<div class="block classes" id="block-classes">
+  
+  <h2>UPSIDE DOWN, EVERYONE LOOKS FINE</h2>
+  <h3>COMFORTING BRAIN SCIENCE WHEN LEARNING HANDSTANDS</h3><p>One of the unspoken fears of learning handstands is that when you're upside down, anyone watching you is looking at your face and thinking it's ridiculous. But the human brain isn't particularly good at reading upside-down faces. So that's one less thing to worry about.</p><p>The proof is in the image above. Look at the two faces in the top row of the picture. They're upside down and look much alike. Both seem normal.</p><p>Now look at the bottom row, showing the same faces the right way up. One is perfectly ordinary, the other is decidedly alarming. The eyes and mouth have been flipped within the face, but somehow we barely notice when the whole picture is upside down.</p><p>This is known as the Thatcher illusion, first demonstrated in a 1980 <a href="https://api.aerialedge.co.uk/email-tracking/3a34f55246e?contactId={{contact.id}}&amp;utm_source=email&amp;utm_medium=email marketing" target="_blank" rel="noopener">journal article</a> by psychologist Peter Thompson using a photograph of Margaret Thatcher. It happens because our brains are much less adept at spotting the relationships between facial features when a face is inverted.</p><p>If you'd like to spend more time upside down, relax and enjoy Sam's Circus Fitness: Handstands classes. You can work on your balance, strength and technique, without worrying about what your face is doing.</p><p><strong>Circus Fitness: Handstands</strong><br>Monday 23rd November | 11.30am-12.30pm<br>Wednesday 25th November | 6pm-7pm<br>£10 drop-in or £7.50 on an 8-class pass</p>
+  <div class="cta-row"><a class="cta" href="https://api.aerialedge.co.uk/email-tracking/ad008a46d13?contactId={{contact.id}}&amp;startdate=2026-11-23&amp;enddate=2026-11-29&amp;date=2026-11-23&amp;utm_source=email&amp;utm_medium=email marketing" target="_blank" rel="noopener noreferrer">Pull a face: book here</a></div>
+</div>
+<div class="divider"></div>
+
+
+<div class="hero"><img src="/assets/images/newsletter/roots-show-nearly-ready/img-11.webp" alt="SWING SOONER ON MONDAYS"></div>
+<div class="block classes" id="block-classes-74069d">
+  
+  <h2>SWING SOONER ON MONDAYS</h2>
+  <h3>FLYING TRAPEZE CLASS NOW STARTS AN HOUR EARLIER</h3><p>Monday's flying trapeze class historically started at 8.30pm, which gave anyone thinking about their first go the entire evening to come up with reasons to stay in. It now starts at 7.30pm, which gives your sofa less opportunity to make its case.</p><p>It's a beginners' class, so no circus experience is needed, and you'll be guided step by step towards swinging through the air by Erica (above) on lines and Lizzie on platform.</p><p>The class description says everyone has to try flying trapeze at least once. We have no way of enforcing that, but we feel strongly about it.</p><p>All you need is close-fitting, stretchy clothing and warm socks to avoid cold feet.</p><p>You could consider Circus Fitness: Flexibility from 6pm-7pm as preparation for flight. You'll be working on the mobility that helps you move freely and confidently on the fly bar.</p><p>The sofa will still be there when you get home.</p><p><strong>Flying trapeze beginners</strong><br>Monday 23rd November | 7.30pm-9pm<br>£25 drop-in or £17 on an 8-class pass · 13+</p>
+  <div class="cta-row"><a class="cta" href="https://api.aerialedge.co.uk/email-tracking/29b05cb8daa?contactId={{contact.id}}&amp;utm_source=email&amp;utm_medium=email marketing" target="_blank" rel="noopener noreferrer">Swing into Monday: book here</a></div>
+</div>
+<div class="divider"></div>
+
+<div class="hero"><img src="/assets/images/newsletter/roots-show-nearly-ready/img-12.jpg" alt=" "></div>
+<div class="block" id="timetable-daytime">
+  <h2> </h2>
+  <p></p>
+  
+</div>
+<div class="divider"></div>
+
+<div class="hero"><img src="/assets/images/newsletter/roots-show-nearly-ready/img-13.jpg" alt=" "></div>
+<div class="block" id="timetable-evenings-weekends">
+  <h2> </h2>
+  <p></p>
+  
+</div>
+<div class="divider"></div>
+
+
+<div class="section-band-img" id="section-shop">
+  <img src="/assets/images/newsletter/roots-show-nearly-ready/img-14.png" alt="SHOP — clothing, gift vouchers and Pay It Forward" width="520">
+</div>
+
+
+<div class="shop-2up">
+  <div class="col">
+    <a href="https://api.aerialedge.co.uk/email-tracking/6ada8e55af1?contactId=PREVIEW&amp;utm_source=email&amp;utm_medium=email marketing" target="_blank">
+      <img src="/assets/images/newsletter/roots-show-nearly-ready/img-15.jpg" alt="Aerial Edge Gift Vouchers" width="240">
+    </a>
+  </div>
+  <div class="col">
+    <a href="https://api.aerialedge.co.uk/email-tracking/8d03d9d835b?contactId=PREVIEW&amp;utm_source=email&amp;utm_medium=email marketing" target="_blank">
+      <img src="/assets/images/newsletter/roots-show-nearly-ready/img-16.webp" alt="Aerial Edge Pay It Forward" width="240">
+    </a>
+  </div>
+</div>
+
+
+<div class="shop-heading">
+  <h2>TAP IMAGE TO BUY YOUR GOODIES</h2>
+  <p>EACH IMAGE HAS A SEPARATE LINK</p>
+</div>
+
+
+<div class="full-img">
+  <a href="https://api.aerialedge.co.uk/email-tracking/8d03d9d835b?contactId=PREVIEW&amp;utm_source=email&amp;utm_medium=email marketing" target="_blank">
+    <img src="/assets/images/newsletter/roots-show-nearly-ready/img-17.png" alt="Aerial Edge clothing store" width="520">
+  </a>
+</div>
+
+
+<div class="divider"></div>
+
+
+<div class="section-band-img" id="section-services">
+  <img src="/assets/images/newsletter/roots-show-nearly-ready/img-18.png" alt="SERVICES — what you can do at Aerial Edge" width="520">
+</div>
+
+
+<div class="full-img">
+  <a href="https://api.aerialedge.co.uk/email-tracking/7d761e651a3?contactId=PREVIEW&amp;utm_source=email&amp;utm_medium=email marketing" target="_blank">
+    <img src="/assets/images/newsletter/roots-show-nearly-ready/img-19.png" alt="What we offer at Aerial Edge" width="520">
+  </a>
+</div>
+
+
+<div class="divider"></div>
+
+
+<div class="social-row">
+  <a href="https://api.aerialedge.co.uk/email-tracking/bb1f8acbfb6?contactId=PREVIEW&amp;utm_source=email&amp;utm_medium=email marketing"><img src="/assets/images/newsletter/roots-show-nearly-ready/img-20.png" alt="Facebook"></a>
+  <a href="https://api.aerialedge.co.uk/email-tracking/4c697c3e02e?contactId=PREVIEW&amp;utm_source=email&amp;utm_medium=email marketing"><img src="/assets/images/newsletter/roots-show-nearly-ready/img-21.png" alt="Instagram"></a>
+  <a href="https://api.aerialedge.co.uk/email-tracking/a4c413342f6?contactId=PREVIEW&amp;utm_source=email&amp;utm_medium=email marketing"><img src="/assets/images/newsletter/roots-show-nearly-ready/img-22.png" alt="TikTok"></a>
+  <a href="https://api.aerialedge.co.uk/email-tracking/da846cf74b9?contactId=PREVIEW&amp;utm_source=email&amp;utm_medium=email marketing"><img src="/assets/images/newsletter/roots-show-nearly-ready/img-23.png" alt="YouTube"></a>
+  <a href="https://api.aerialedge.co.uk/email-tracking/7d761e651a3?contactId=PREVIEW&amp;utm_source=email&amp;utm_medium=email marketing"><img src="/assets/images/newsletter/roots-show-nearly-ready/img-24.png" alt="Website"></a>
+</div>
+
+
+<div class="contact-band" id="section-contact">
+  <div class="contact-row">
+    <div class="col col-video">
+      <a href="https://api.aerialedge.co.uk/email-tracking/a016230cfba?contactId=PREVIEW&amp;utm_source=email&amp;utm_medium=email marketing">
+        <img src="/assets/images/newsletter/roots-show-nearly-ready/img-25.jpg" alt="Find us — quick video tour of the front door at 240 Edmiston Drive">
+        <span class="play-overlay"><span></span></span>
+      </a>
+    </div>
+    <div class="col col-text">
+      <h3>How To Get In Touch With Us</h3>
+      <p>The best ways to talk to us are through email and text on <a class="tel" href="tel: 447414438501">(+44) 07414 438 501</a> — or just drop in and have a coffee in reception.</p>
+      <p>We monitor social media DMs too, they just might not be answered as quickly.</p>
+      <p>Tap the video on the left for a quick guide to our front door at 240 Edmiston Drive, Glasgow G51 2YU.</p>
+    </div>
+  </div>
+</div>
+
+
+<div class="map-row">
+  <img src="/assets/images/newsletter/roots-show-nearly-ready/img-26.png" alt="Route map to Aerial Edge, 240 Edmiston Drive, Glasgow G51 2YU">
+</div>
+
+
+<div class="footer">
+  <div class="legal">
+    <em>Copyright © 2026&nbsp; Aerial Edge, All rights reserved.</em><br><br>
+    <strong>Our e-mail address is:</strong><br>
+    <a href="mailto:info@aerialedge.co.uk">info@aerialedge.co.uk</a><br><br>
+    Want to change how you receive these emails?<br>
+    You can unsubscribe from this list.
+  </div>
+</div>
+</div>
+
+</div>
+</div>
