@@ -217,7 +217,7 @@ ASTRO_OWNED_TOPLEVEL=(
   "blog" "cgfcircusforall" "circus-challenge" "circus-holidays"
   "circus-shows" "classes" "easter-edge" "events" "foundation-course"
   "four-week-intensive" "little-circus-stars" "news" "newsletter" "our-team"
-  "phase-2" "philosophy" "portfolio" "privacy"
+  "philosophy" "portfolio" "privacy"
   "professional-development-programme" "programmes" "protrack" "publish"
   "safeguarding" "scaffold-test" "services" "shows" "sponsored-places"
   "terms" "videos" "youth-performance"
