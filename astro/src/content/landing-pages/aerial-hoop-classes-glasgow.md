@@ -61,4 +61,4 @@ Every button above takes you to TeamUp, our booking system. Open the Schedule ta
 
 ##### Questions?
 
-Email [info@contact.aerialedge.co.uk](mailto:info@contact.aerialedge.co.uk) or send a WhatsApp message to 07360 546 232. Tell us you saw this page – it helps us know our classes are reaching the right people.
+Email [info@contact.aerialedge.co.uk](mailto:info@contact.aerialedge.co.uk) or text 07414 438 501 (before 5pm). Tell us you saw this page – it helps us know our classes are reaching the right people.
