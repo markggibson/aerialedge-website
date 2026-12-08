@@ -29,7 +29,7 @@ Flexibility in circus is unlike other physical activities, and Aerial Edge has i
 The demands of aerial activities in particular are very different for your body and we’re all about safety so that you can sustain your training well into your old age.
 Our flex classes strengthen and stretch all the muscle groups, and focus on particular areas at different times. You can get a programme to maintain at home.
 
-### Circus Fitness - Handstands (Wednesdays)
+### Circus Fitness - Handstands (Mondays & Wednesdays)
 If you want to start training for handstands or improve on what you have already this 60 minute class will include drills and skill building to get you upside down.
 
 ### Circus Fitness - Aerial Conditioning (Tuesdays & Thursdays)
