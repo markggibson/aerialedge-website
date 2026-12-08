@@ -96,14 +96,3 @@ You choose four arts to focus on over the four days. Each pathway has a 90-minut
 People make appreciable improvements because everyone is moving together through the experience, and some arts improve technique in others.
 
 More about Easter Edge [here](/easter-edge/)
-
-
-
----
-
-## Circus Holidays
-<p>Fancy training on a beachside rig with your Aerial Edge friends and instructors? Doing an intensive training camp at specialist facilities? Enjoying some sightseeing a nightlife while you’re there? </p>
-
-<p>Aerial Edge collaborations over the last two years have given groups of students the opportunity to train at circus schools in beautiful landscapes like Goa in India, Florianopolis in Brazil, and Beirut in Lebanon. </p>
-
-<p>More about circus holidays coming soon</p>
