@@ -22,7 +22,7 @@ Circus fitness is priced at £7.50 (with an 8-class pass) or £10 drop-in per 60
 - It’s an affordable way to raise your game in your chosen arts.
 We’ve had people of all shapes, sizes and ages gaining benefits from these classes.
 
-### Circus Fitness - Flexibility (Mondays)
+### Circus Fitness - Flexibility (Mondays & Fridays)
 So you can do the splits? Great! But don’t try that on the aerial apparatus until you’ve built the strength in the right places or you could over-extend and rip your muscles or ligaments.
 And if you are about as flexible as an iron girder, we can change that in a way that won’t hurt and you will enjoy. You won’t find any forced movement here.
 Flexibility in circus is unlike other physical activities, and Aerial Edge has its own unique approach to it.
