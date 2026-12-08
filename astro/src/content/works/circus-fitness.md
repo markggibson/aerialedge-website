@@ -39,13 +39,6 @@ Conditioning literally means creating the conditions you will be in when you’r
 But in conditioning class, certain movements are done in a controlled, step-by-step manner, which develops greater range in the movements.
 All of which means that when you go into the wild with the apparatus and string it all together, you perform better in every way and you are much less likely to get injured.
 
-### Circus Fitness - Contemporary and Creative Movement for Aerialists (Fridays)
-
-This is a class for aerialists, specialist skill performers and movers of all backgrounds who want to explore contemporary dance and creative movement. Drawing from contemporary techniques and floor work, the class supports the development of movement quality, spatial awareness and creativity.
-
-Each session includes technique work, skill development and choreographic exercises that encourage original expression and support your movement practice both on the floor and in the air!
-
-
 <a href="/classes/2022/07/23/why-circus-fitness.html">Read more</a>
 
 <iframe width="700" height="394" src="https://www.youtube.com/embed/WDRLdUP7sPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
