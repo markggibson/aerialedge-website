@@ -27,15 +27,11 @@ You’re in good hands at Aerial Edge. We have decades of high-level expertise i
 - **[Professional Development Programme:](/professional-development-programme/)** Six months, 10am-5pm, Mon-Fri. £4,499. Two intakes a year, in March and August, alongside the Foundation Course. Apply [here](/professional-development-programme/)
   - 10th August to 28th November 2026, then 30th November 2026 to 29th January 2027 (Christmas break after 18th December, resuming 4th January)
   - 1st March 2027 to 19th June 2027, then 21st June to 6th August 2027
-  - 9th August 2027 to 27th November 2027, then 3rd January to 18th February 2028
+  - 9th August 2027 to 27th November 2027, then 3rd January to 28th January 2028
 - **[Foundation Course in Circus Arts:](/foundation-course/)** Four months, 10am-5pm, Mon-Fri. £2,999. Apply [here](/foundation-course/)
-  - 10th August to 28th November 2026
   - 1st March to 19th June 2027
   - 9th August to 27th November 2027
 - **[Circus Intensive Courses:](/four-week-intensive/)** 4 weeks, 10am-5pm, Mon-Fri. £795. Apply [here](/four-week-intensive/)
-  - 29th June to 24th July 2026
-  - 10th August to 4th September 2026
-  - 28th September to 22nd October 2026 (ends Thursday — Friday 23rd is October Edge)
   - 1st March to 25th March 2027 (ends Thursday — Friday 26th is Easter Edge)
   - 19th April to 14th May 2027
   - 28th June to 23rd July 2027
