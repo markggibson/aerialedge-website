@@ -24,7 +24,7 @@ about:
   body: Anyone can do circus, regardless of age, body type, experience or other factors. We start where you are now, then build from there. And there’s more to it than meets the eye! As you meet the challenges aerial or acrobatic training, you discover things about yourself that may surprise you!
   image: /assets/images/AELogoGreyBadge-sm.png
 intensive:
-  title: Intensive circus courses for 2026
+  title: Intensive circus courses for 2027
   body: Full-time 6-month Professional Development Programme, 4-month Foundation courses & 4-week Intensives; part-time Pro-Track Programme & Rigging courses; plus an annual Easter, July and October festival
   button:
     text: Learn More
@@ -99,7 +99,7 @@ program_features:
   - small_title: Aerial Classes
     title_lines:
       - Weekdays and  weekends
-      - Come and get upside down with us! Learn to perform exciting and different tricks and moves on aerial equipment including trapeze, hoop, silks (aka lyra), rope and more. Make your Instagram pop!
+      - Come and get upside down with us! Learn to perform exciting and different tricks and moves on aerial equipment including trapeze, hoop (aka lyra), silks, rope and more. Make your Instagram pop!
     video_src: /assets/images/videos/Aerials-no-titles.mp4
     button:
       text: Book a class
@@ -114,7 +114,7 @@ pricing:
       icon: fa fa-heart
       price_tiers:
         - £7.5 (8-class pass)
-        - £8 (4-class pass)
+        - £8.75 (4-class pass)
         - £10 (drop-in)
     - title: Aerial
       icon: fa  fa-arrow-up
