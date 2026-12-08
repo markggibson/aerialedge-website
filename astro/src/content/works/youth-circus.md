@@ -14,7 +14,7 @@ link:
 
 Youth Circus is for anyone under 18 (under-3s get to bring a participating adult). Classes cover a multitude of circus disciplines to give you a broad range of skills and allow you to discover where your talents lie.
 
-Includes aerial arts, acrobatics, trampoline & juggling. Ages 1-7, 7-13 & 13-18. £12 per 90min class.
+Includes aerial arts, acrobatics, trampoline & juggling. Ages 1-6, 7-13 & 13-18. £12 per 90min class.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/_llg6GFrXrM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
@@ -49,7 +49,7 @@ Because we are in a new venue, we anticipate that once term has begun, we may be
 
 <ul>
 <li>Monday Flying Trapeze 18:00 - 19:30 (Ages 7-13 & 13+)</li>
-<li>Wednesday Youth Circus 16:30 - 18:00 (Ages 7-13 & 13+)</li>
+<li>Wednesday Youth Circus 17:30 - 19:00 (Ages 7-13 & 13+)</li>
 <li>Monday Little Circus Stars 17:00 - 18:00 (Ages 2-6)</li>
 <li>Sunday Youth Circus 10:00 - 11:30 (Ages 7-13)</li>
 <li>Sunday Youth Circus 11:30 - 13:00 (Ages 7-13)</li>
@@ -84,7 +84,3 @@ It’s never mundane – this is where happy memories are made.
 And the best part? Everyone goes home tired, guaranteeing a good night's sleep. Let the adventures begin!
 
 Our holiday camps are for ages 7-18 years
-
-Our next holiday camps:
-- August Summer Camp: 3rd to 7th August 2026 **- £60 per day, or £240 for all five days (book all five and one day is free)**
-- Youth Circus Camp (October half-term): 12th to 16th October 2026
