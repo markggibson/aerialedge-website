@@ -29,15 +29,10 @@ Flexibility in circus is unlike other physical activities, and Aerial Edge has i
 The demands of aerial activities in particular are very different for your body and we’re all about safety so that you can sustain your training well into your old age.
 Our flex classes strengthen and stretch all the muscle groups, and focus on particular areas at different times. You can get a programme to maintain at home.
 
-### Circus Fitness - Aerial & Acro (Tuesdays)
-This a great first step if you fancy finding out what circus arts are about – find out where your talents lie!
-The training will also scale your fitness and skill level because you experience many different kinds of circus apparatus and techniques so you’re constantly training your brain as well as your body.
-This is a fun fitness class with a mix of aerial and acrobatic circus arts. This is great for all round fitness as well as learning some fundamental skills in a wide variety of disciplines. You may be on trapeze, climbing a rope, on our tumbletrack or a trampoline. The equipment may change from weeke to week but you will be working on skills and fitness adapted to your level, from absolute beginner to more advanced.
-
 ### Circus Fitness - Handstands (Wednesdays)
 If you want to start training for handstands or improve on what you have already this 60 minute class will include drills and skill building to get you upside down.
 
-### Circus Fitness - Aerial Conditioning (Thursdays)
+### Circus Fitness - Aerial Conditioning (Tuesdays & Thursdays)
 Any circus activity will build your strength but conditioning is a different thing.
 You can develop muscles that support your movements in the gym. But that won’t prep your body for what you want it to do in your circus arts.
 Conditioning literally means creating the conditions you will be in when you’re performing aerial acrobatic sequences of movements.
