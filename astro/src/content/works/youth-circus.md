@@ -14,7 +14,7 @@ link:
 
 Youth Circus is for anyone under 18 (under-3s get to bring a participating adult). Classes cover a multitude of circus disciplines to give you a broad range of skills and allow you to discover where your talents lie.
 
-Includes aerial arts, acrobatics, trampoline & juggling. Ages 1-7, 7-12 & 12-18. £12 per 90min class.
+Includes aerial arts, acrobatics, trampoline & juggling. Ages 1-7, 7-13 & 13-18. £12 per 90min class.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/_llg6GFrXrM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
@@ -48,11 +48,11 @@ Because we are in a new venue, we anticipate that once term has begun, we may be
 <p>You can book for ongoing classes or drop in for a single class. Any spaces available in our classes you can drop in for one class to try it out or book the membership which spreads the payments across the whole year</p>
 
 <ul>
-<li>Monday Flying Trapeze 18:00 - 19:30 (Ages 7-12 & 13+)</li>
-<li>Wednesday Youth Circus 16:30 - 18:00 (Ages 7-12 & 13+)</li>
+<li>Monday Flying Trapeze 18:00 - 19:30 (Ages 7-13 & 13+)</li>
+<li>Wednesday Youth Circus 16:30 - 18:00 (Ages 7-13 & 13+)</li>
 <li>Monday Little Circus Stars 17:00 - 18:00 (Ages 2-6)</li>
-<li>Sunday Youth Circus 10:00 - 11:30 (Ages 7-12)</li>
-<li>Sunday Youth Circus 11:30 - 13:00 (Ages 7-12)</li>
+<li>Sunday Youth Circus 10:00 - 11:30 (Ages 7-13)</li>
+<li>Sunday Youth Circus 11:30 - 13:00 (Ages 7-13)</li>
 <li>Sunday Youth Circus 13:00 - 14:30 (Ages 13+)</li>
 </ul>
 
