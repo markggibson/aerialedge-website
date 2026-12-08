@@ -62,9 +62,9 @@ store:
     url: https://store.aerialedge.co.uk/
     target: _blank
 program_features:
-  - small_title: Acrobalance, Acrobatics & Trampolining
+  - small_title: Group and Partner Acro, Acrobatics & Trampolining
     title_lines:
-      - Wednesdays & Thursdays
+      - Mondays & Thursdays
       - Come and learn with us! Classes are open to complete beginners, intermediate and advanced students of all ages.
     video_src: /assets/images/videos/Acrobatics-no-title.mp4
     button:
@@ -81,7 +81,7 @@ program_features:
     kind: callout
   - small_title: Flying Trapeze Classes
     title_lines:
-      - Mondays, Wednesdays, Fridays and Sundays
+      - Every day
       - Come fly with us! Classes are open to complete beginners, intermediate and advanced students of all ages. Learn tricks on the bar, cradle tricks on the catcher and returns to platform. Maybe even star in one of our shows.
     video_src: /assets/images/videos/Fly-trap-promo.mp4
     button:
