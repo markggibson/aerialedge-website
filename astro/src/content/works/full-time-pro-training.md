@@ -33,7 +33,6 @@ You’re in good hands at Aerial Edge. We have decades of high-level expertise i
   - 9th August to 27th November 2027
 - **[Circus Intensive Courses:](/four-week-intensive/)** 4 weeks, 10am-5pm, Mon-Fri. £795. Apply [here](/four-week-intensive/)
   - 1st March to 25th March 2027 (ends Thursday — Friday 26th is Easter Edge)
-  - 19th April to 14th May 2027
   - 28th June to 23rd July 2027
   - 9th August to 3rd September 2027
 - **[Pro-Track Training:](/protrack/)** Personalised programme based on classes and self-training slots in our daytime schedule, which are reserved for circus pros and full-time students, as well as our evening sessions. Your part-time programme is adaptable and changes monthly. Apply [here](/protrack/)
