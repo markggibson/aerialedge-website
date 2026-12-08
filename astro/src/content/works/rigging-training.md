@@ -41,9 +41,11 @@ Aerial Edge provides rigging training in several different ways. Check our newsl
 </video>
 
 ### Booking
-This following courses will run from 10am to 5pm on the following dates:
-- Rigging for Circus Arts Part 1 - March 15th & 16th 2025 - £330
-- Rigging for Circus Arts Part 2 - April 12th & 13th 2025 - £330
+These courses run from 10am to 5pm.
+- Rigging for Circus Arts Part 1 - £330
+- Rigging for Circus Arts Part 2 - £330
+
+For dates, [ask us](mailto:info@contact.aerialedge.co.uk).
 
 [Contact us with any questions](/#contact)
 
