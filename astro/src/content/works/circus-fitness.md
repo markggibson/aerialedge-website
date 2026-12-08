@@ -16,7 +16,7 @@ Switch circuits for circus! You’ll get fitter and stronger while hanging from 
 Circus Fitness classes work for beginners and people who want to develop or maintain their circus abilities. These inexpensive sessions build your coordination and strength with a constant stream of fresh challenges, and there’s an aerobic aspect too.
 Our Circus Fitness classes are designed to turbo-charge your development in your arts. Do these, and everything else gets easier and looks better!
 
-Circus fitness is priced at £7.50 (with an 8-class pass) or £10 drop-in per 60-minute session because:
+Circus fitness is priced at £7.50 (with an 8-class pass), £8.75 (with a 4-class pass) or £10 drop-in per 60-minute session because:
 - It’s inclusive, making it more possible for more people to enjoy the benefits of circus training.
 -  It’s appealing to people whose focus is fitness with fun, without necessarily wanting to develop their skills in one particular area.
 - It’s an affordable way to raise your game in your chosen arts.
