@@ -58,8 +58,6 @@ More on the Professional Development Programme [here](/professional-development-
 ## Four-Month Foundation Course in Circus Arts
 This is like no other Foundation Course. Our unique approach means you can gain solid skills in a broad range of arts, and life skills along the way
 
-Plus you get an amazing show reel, filmed by our cinematographer Gabriel Stella! Use it with applications for courses, funding or work.
-
 You’ll create a solo act and work with a professional Director to perform in an ensemble show.
 
 More info on the Four-Month Full-Time Foundation Course [here](/foundation-course/).
