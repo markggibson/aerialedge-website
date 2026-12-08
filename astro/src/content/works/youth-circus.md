@@ -50,7 +50,7 @@ Because we are in a new venue, we anticipate that once term has begun, we may be
 <ul>
 <li>Monday Flying Trapeze 18:00 - 19:30 (Ages 7-13 & 13+)</li>
 <li>Wednesday Youth Circus 17:30 - 19:00 (Ages 7-13 & 13+)</li>
-<li>Monday Little Circus Stars 17:00 - 18:00 (Ages 2-6)</li>
+<li>Monday Little Circus Stars 17:00 - 18:00 (Ages 1-6)</li>
 <li>Sunday Youth Circus 10:00 - 11:30 (Ages 7-13)</li>
 <li>Sunday Youth Circus 11:30 - 13:00 (Ages 7-13)</li>
 <li>Sunday Youth Circus 13:00 - 14:30 (Ages 13+)</li>
