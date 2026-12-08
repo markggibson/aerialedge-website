@@ -135,7 +135,7 @@ pricing:
         - £20 (drop-in)
 timetable:
   title: Timetable
-  image: /assets/images/timetable-jan.jpg
+  image: /assets/images/cms/timetable.jpg
   button:
     text: Book a class
     url: https://goteamup.com/p/3751555-aerial-edge/
