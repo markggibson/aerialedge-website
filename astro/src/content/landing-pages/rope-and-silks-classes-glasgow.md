@@ -59,7 +59,7 @@ Already training? Aerial Silks Intermediate – Wednesdays, 7pm, with Nea. Ages 
 
 **Rope, Silks & Straps (Mixed Aerial) – Sundays, 2.30pm**
 
-With Nea. Ages 13+. Beginners are welcome. This class mixes rope, silks and straps. Straps are two fabric loops hanging side by side, which you hold at the wrists to pull yourself up into shapes between them. If you can't decide between rope and silks, this is the class that doesn't make you choose.
+With Nea. Ages 16+. Beginners are welcome. This class mixes rope, silks and straps. Straps are two fabric loops hanging side by side, which you hold at the wrists to pull yourself up into shapes between them. If you can't decide between rope and silks, this is the class that doesn't make you choose.
 
 90-minute class. £25 drop-in, or £17 on an Aerial 8 Class Pass.
 
