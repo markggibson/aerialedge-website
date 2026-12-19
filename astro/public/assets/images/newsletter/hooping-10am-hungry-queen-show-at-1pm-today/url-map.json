@@ -1,0 +1,276 @@
+{
+  "slug": "2026-12-19-hooping-10am-hungry-queen-show-at-1pm-today",
+  "source": "GoHighLevel send log record 6b25c9168206ced31d29e075",
+  "min_image_bytes": 0,
+  "max_images_per_email": 999,
+  "tracking_pixel_bytes": 100,
+  "max_image_bytes": 0,
+  "compress_above_bytes": 2097152,
+  "source_image_count": 31,
+  "rows": [
+    {
+      "pos": 1,
+      "url": "https://storage.googleapis.com/msgsndr/F91Gp3e8aSGltf3UnAzV/media/66bc9910c3dedc301712043a.png",
+      "file": "img-01.png",
+      "size": 57691,
+      "alt": "Aerial Edge, Glasgow",
+      "status": "ok"
+    },
+    {
+      "pos": 2,
+      "url": "https://files.leadconnectorhq.com/file/6b25c8fda35c70a8c3afd7e1/timeline-send-2026-12-19-workshops-65de6c.png",
+      "file": "img-02.png",
+      "size": 13386,
+      "alt": "MULTIPLE DEGREES OF FREEDOM timeline",
+      "status": "ok"
+    },
+    {
+      "pos": 3,
+      "url": "https://files.leadconnectorhq.com/file/6b25c8cadd5f6a8bea61e5dd/yara-hoop-story-v2.gif",
+      "file": "img-03.webp",
+      "size": 816488,
+      "alt": "MULTIPLE DEGREES OF FREEDOM",
+      "status": "ok",
+      "source_bytes": 10384831,
+      "transform": "re-encoded animated\u2192animated WebP at quality 55 (method 4); full resolution and frame rate kept, 10141 KB \u2192 797 KB"
+    },
+    {
+      "pos": 4,
+      "url": "https://files.leadconnectorhq.com/file/6b25c8ccb5461a1d589940b3/acro-jam-izzy-v3.gif",
+      "file": "img-04.webp",
+      "size": 410306,
+      "alt": "DO MORE WITH YOUR MUSIC",
+      "status": "ok",
+      "source_bytes": 3860089,
+      "transform": "re-encoded animated\u2192animated WebP at quality 55 (method 4); full resolution and frame rate kept, 3769 KB \u2192 400 KB"
+    },
+    {
+      "pos": 5,
+      "url": "https://files.leadconnectorhq.com/file/6b25c8fe9e14be218ecaf5dc/timeline-send-2026-12-19-shows-f024b6.png",
+      "file": "img-05.png",
+      "size": 10615,
+      "alt": "GASP LIKE YOU MEAN IT timeline",
+      "status": "ok"
+    },
+    {
+      "pos": 6,
+      "url": "https://files.leadconnectorhq.com/file/6b25c8ce0fa10ffa2cb1ebc6/hatch-drop-v3.gif",
+      "file": "img-06.webp",
+      "size": 501298,
+      "alt": "GASP LIKE YOU MEAN IT",
+      "status": "ok",
+      "source_bytes": 3245583,
+      "transform": "re-encoded animated\u2192animated WebP at quality 55 (method 4); full resolution and frame rate kept, 3169 KB \u2192 489 KB"
+    },
+    {
+      "pos": 7,
+      "url": "https://files.leadconnectorhq.com/file/6b25c8feee09a9201491d1ad/timeline-send-2026-12-19-courses.png",
+      "file": "img-07.png",
+      "size": 16373,
+      "alt": "NEW YEAR RESOLUTION THAT'S A DONE DEAL timeline",
+      "status": "ok"
+    },
+    {
+      "pos": 8,
+      "url": "https://files.leadconnectorhq.com/file/6b25c8d04654d87179c57f44/4wk-pro-intensive-slide.png",
+      "file": "img-08.png",
+      "size": 851653,
+      "alt": "NEW YEAR RESOLUTION THAT'S A DONE DEAL",
+      "status": "ok"
+    },
+    {
+      "pos": 9,
+      "url": "https://files.leadconnectorhq.com/file/6b25c8ff9e14be218ecaf609/timeline-send-2026-12-19-events.png",
+      "file": "img-09.png",
+      "size": 10700,
+      "alt": "THE EXETER EDGE timeline",
+      "status": "ok"
+    },
+    {
+      "pos": 10,
+      "url": "https://files.leadconnectorhq.com/file/6b25c8dcb5461a1d589942e5/exeter-four-v4.gif",
+      "file": "img-10.webp",
+      "size": 2494962,
+      "alt": "THE EXETER EDGE",
+      "status": "ok",
+      "source_bytes": 19655881,
+      "transform": "re-encoded animated\u2192animated WebP at quality 55 (method 4); full resolution and frame rate kept, 19195 KB \u2192 2436 KB"
+    },
+    {
+      "pos": 11,
+      "url": "https://files.leadconnectorhq.com/file/6b25c8ffb5461a1d589947f2/timeline-send-2026-12-19-youth.png",
+      "file": "img-11.png",
+      "size": 14719,
+      "alt": "SPUN FOR YOUR LIFE timeline",
+      "status": "ok"
+    },
+    {
+      "pos": 12,
+      "url": "https://files.leadconnectorhq.com/file/6b25c8dfa35c70a8c3afd3e5/2u8a7982.jpg",
+      "file": "img-12.jpg",
+      "size": 222874,
+      "alt": "SPUN FOR YOUR LIFE",
+      "status": "ok"
+    },
+    {
+      "pos": 13,
+      "url": "https://files.leadconnectorhq.com/file/6b25c9002bf66533592b1b52/timeline-send-2026-12-19-classes-0e361d.png",
+      "file": "img-13.png",
+      "size": 28175,
+      "alt": "CLASSES ON DURING THE HOLS timeline",
+      "status": "ok"
+    },
+    {
+      "pos": 14,
+      "url": "https://files.leadconnectorhq.com/file/6b25c8f5d3d58a684be22a33/yara-skin-the-cat-v3-2.gif",
+      "file": "img-14.webp",
+      "size": 988932,
+      "alt": "CLASSES ON DURING THE HOLS",
+      "status": "ok",
+      "source_bytes": 18403936,
+      "transform": "re-encoded animated\u2192animated WebP at quality 55 (method 4); full resolution and frame rate kept, 17972 KB \u2192 965 KB"
+    },
+    {
+      "pos": 15,
+      "url": "https://files.leadconnectorhq.com/file/6b25c8f7dd5f6a8bea61eb9d/helen-fly-pole-v1.gif",
+      "file": "img-15.webp",
+      "size": 412862,
+      "alt": "THE FLY POLE ROOM MAY KEEP MOVING",
+      "status": "ok",
+      "source_bytes": 3142885,
+      "transform": "re-encoded animated\u2192animated WebP at quality 55 (method 4); full resolution and frame rate kept, 3069 KB \u2192 403 KB"
+    },
+    {
+      "pos": 16,
+      "url": "https://files.leadconnectorhq.com/file/6b25c8fadd5f6a8bea61ebc5/kerri-hoop-v2.gif",
+      "file": "img-16.webp",
+      "size": 1294554,
+      "alt": "ONE HOOP, THREE DIFFERENT ANSWERS",
+      "status": "ok",
+      "source_bytes": 11198955,
+      "transform": "re-encoded animated\u2192animated WebP at quality 55 (method 4); full resolution and frame rate kept, 10936 KB \u2192 1264 KB"
+    },
+    {
+      "pos": 17,
+      "url": "https://files.leadconnectorhq.com/file/6b25c8fb4654d87179c584df/timetable-daytime-261219.png",
+      "file": "img-17.jpg",
+      "size": 94466,
+      "alt": "",
+      "status": "ok"
+    },
+    {
+      "pos": 18,
+      "url": "https://files.leadconnectorhq.com/file/6b25c8fd4654d87179c58523/timetable-evenings-weekends-261219.png",
+      "file": "img-18.jpg",
+      "size": 116498,
+      "alt": "",
+      "status": "ok"
+    },
+    {
+      "pos": 19,
+      "url": "https://storage.googleapis.com/msgsndr/F91Gp3e8aSGltf3UnAzV/media/66bccfe94be04f3fc8521f1d.png",
+      "file": "img-19.png",
+      "size": 8872,
+      "alt": "SHOP \u2014 clothing, gift vouchers and Pay It Forward",
+      "status": "ok"
+    },
+    {
+      "pos": 20,
+      "url": "https://storage.googleapis.com/msgsndr/F91Gp3e8aSGltf3UnAzV/media/66bcd068b36c0d1e8e9d9fd3.jpeg",
+      "file": "img-20.jpg",
+      "size": 759461,
+      "alt": "Aerial Edge Gift Vouchers",
+      "status": "ok"
+    },
+    {
+      "pos": 21,
+      "url": "https://storage.googleapis.com/msgsndr/F91Gp3e8aSGltf3UnAzV/media/66bcd08d08a2a158b9825939.png",
+      "file": "img-21.webp",
+      "size": 67390,
+      "alt": "Aerial Edge Pay It Forward",
+      "status": "ok",
+      "source_bytes": 2397485,
+      "transform": "re-encoded still PNG\u2192WebP at quality 55 (method 4); full resolution and frame rate kept, 2341 KB \u2192 65 KB"
+    },
+    {
+      "pos": 22,
+      "url": "https://storage.googleapis.com/msgsndr/F91Gp3e8aSGltf3UnAzV/media/66bcd050d0ee367b7e86e7f0.png",
+      "file": "img-22.png",
+      "size": 694972,
+      "alt": "Aerial Edge clothing store",
+      "status": "ok"
+    },
+    {
+      "pos": 23,
+      "url": "https://storage.googleapis.com/msgsndr/F91Gp3e8aSGltf3UnAzV/media/66bcd471c3dedcfc5f129cf5.png",
+      "file": "img-23.png",
+      "size": 8279,
+      "alt": "SERVICES \u2014 what you can do at Aerial Edge",
+      "status": "ok"
+    },
+    {
+      "pos": 24,
+      "url": "https://storage.googleapis.com/msgsndr/F91Gp3e8aSGltf3UnAzV/media/66bcd4b980910829cbaf8c1f.png",
+      "file": "img-24.png",
+      "size": 240558,
+      "alt": "What we offer at Aerial Edge",
+      "status": "ok"
+    },
+    {
+      "pos": 25,
+      "url": "https://storage.googleapis.com/preview-production-assets/email/img/hl_default_img/social/facebook_circle_grey.png",
+      "file": "img-25.png",
+      "size": 1046,
+      "alt": "Facebook",
+      "status": "ok"
+    },
+    {
+      "pos": 26,
+      "url": "https://storage.googleapis.com/preview-production-assets/email/img/hl_default_img/social/instagram_circle_grey.png",
+      "file": "img-26.png",
+      "size": 1624,
+      "alt": "Instagram",
+      "status": "ok"
+    },
+    {
+      "pos": 27,
+      "url": "https://storage.googleapis.com/preview-production-assets/email/img/hl_default_img/social/tiktok_circle_grey.png",
+      "file": "img-27.png",
+      "size": 714,
+      "alt": "TikTok",
+      "status": "ok"
+    },
+    {
+      "pos": 28,
+      "url": "https://storage.googleapis.com/preview-production-assets/email/img/hl_default_img/social/youtube_circle_grey.png",
+      "file": "img-28.png",
+      "size": 1170,
+      "alt": "YouTube",
+      "status": "ok"
+    },
+    {
+      "pos": 29,
+      "url": "https://storage.googleapis.com/preview-production-assets/email/img/hl_default_img/social/website_circle_grey.png",
+      "file": "img-29.png",
+      "size": 1838,
+      "alt": "Website",
+      "status": "ok"
+    },
+    {
+      "pos": 30,
+      "url": "https://i.vimeocdn.com/video/1504244240-1346bdfc9f3a464f6b4c472dc97ba11eb225b93564533d93e99bba1c91ea4e67-d_640.jpg",
+      "file": "img-30.jpg",
+      "size": 19936,
+      "alt": "Find us \u2014 quick video tour of the front door at 240 Edmiston Drive",
+      "status": "ok"
+    },
+    {
+      "pos": 31,
+      "url": "https://storage.googleapis.com/msgsndr/F91Gp3e8aSGltf3UnAzV/media/66bcd9c308a2a16968826ffd.png",
+      "file": "img-31.png",
+      "size": 780243,
+      "alt": "Route map to Aerial Edge, 240 Edmiston Drive, Glasgow G51 2YU",
+      "status": "ok"
+    }
+  ]
+}
