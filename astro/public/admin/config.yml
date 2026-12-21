@@ -279,7 +279,7 @@ collections:
                 hint: "Three lines for the big H1. First gets .fir, second .sec, third+ .thir."
                 field: { name: line, label: Line, widget: string }
               - name: cta_buttons
-                label: CTA buttons (Book / Tickets / Store)
+                label: CTA buttons (Book / Tickets)
                 widget: list
                 required: false
                 default: []
@@ -343,7 +343,8 @@ collections:
                     display_fields: [title]
                   - { name: style, label: Tile style, widget: select, options: ["", "wide"], required: false, hint: "Empty = standard (500x350). 'wide' = double-width (1000x350)." }
 
-          # Blocks 6 + 7: Gift Vouchers + Clothing Store (side-by-side)
+          # Blocks 6 + 7: Gift Vouchers + optional shop block (side-by-side
+          # when both present; vouchers centred alone when store is empty)
           - name: vouchers
             label: Gift Vouchers block
             widget: object
@@ -361,8 +362,9 @@ collections:
                   - { name: target, label: Link target (e.g. _blank), widget: string, required: false }
 
           - name: store
-            label: Clothing Store block
+            label: Shop block (optional, leave empty; removed Dec 2026)
             widget: object
+            required: false
             collapsed: true
             fields:
               - { name: title, label: Title, widget: string }

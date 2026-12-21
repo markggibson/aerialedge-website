@@ -236,7 +236,7 @@ const localBusinessSchema = {
   <div class="full no-padding">
     <div class="four spacing"></div>
     <div class="row">
-      <div class="large-6 columns">
+      <div class={home.store ? 'large-6 columns' : 'large-6 columns large-centered'}>
         <div class="section-title">
           <h3>{home.vouchers.title}</h3>
           <p class="big-size">{home.vouchers.body}</p>
@@ -247,17 +247,19 @@ const localBusinessSchema = {
           </p>
         </div>
       </div>
-      <div class="large-6 columns">
-        <div class="section-title">
-          <h3>{home.store.title}</h3>
-          <p class="big-size">{home.store.body}</p>
-          <img src={home.store.image} alt="" />
-          <div class="two spacing"></div>
-          <p>
-            <a class="button small" href={home.store.button.url} target={home.store.button.target}>{home.store.button.text}</a>
-          </p>
+      {home.store && (
+        <div class="large-6 columns">
+          <div class="section-title">
+            <h3>{home.store.title}</h3>
+            <p class="big-size">{home.store.body}</p>
+            <img src={home.store.image} alt="" />
+            <div class="two spacing"></div>
+            <p>
+              <a class="button small" href={home.store.button.url} target={home.store.button.target}>{home.store.button.text}</a>
+            </p>
+          </div>
         </div>
-      </div>
+      )}
     </div>
   </div>
 

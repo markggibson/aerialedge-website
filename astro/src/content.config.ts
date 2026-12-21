@@ -234,19 +234,23 @@ const homepage = defineCollection({
         .min(1),
     }),
 
-    // Blocks 6 + 7: Gift Vouchers and Clothing Store (side-by-side row).
+    // Blocks 6 + 7: Gift Vouchers and (optional) Clothing Store. With both
+    // present they sit side-by-side; with the store block absent the
+    // vouchers box renders centred on its own (store removed task #3438).
     vouchers: z.object({
       title: z.string(),
       body: z.string(),
       image: z.string(),
       button: buttonSchema,
     }),
-    store: z.object({
-      title: z.string(),
-      body: z.string(),
-      image: z.string(),
-      button: buttonSchema,
-    }),
+    store: z
+      .object({
+        title: z.string(),
+        body: z.string(),
+        image: z.string(),
+        button: buttonSchema,
+      })
+      .optional(),
 
     // Block 8 (audit-expanded): the alternating video-parallax + dark-callout
     // band. v1 has 3 video + 2 callout in alternation. Modelled as an

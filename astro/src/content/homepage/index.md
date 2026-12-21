@@ -12,9 +12,6 @@ hero:
     - text: Event Tickets
       url: https://www.tickettailor.com/events/aerialedgecircusschoolcic/
       target: _blank
-    - text: Clothing Store
-      url: https://store.aerialedge.co.uk
-      target: _blank
   body_html: We have fun classes for all abilities, from toddlers to pensioners, and professional training too. Aerial Edge is a not-for-profit organisation, with sponsored places for people who experience barriers to participation. <a href="/index.html#contact">Sign up for our newsletter </a>to keep up with our ever-evolving schedule.
   video_src: /assets/images/@stock/Hero2.mp4
   video_poster: /assets/images/@stock/Hero2-poster.jpg
@@ -52,14 +49,6 @@ vouchers:
   button:
     text: Buy a Voucher
     url: https://giftup.app/place-order/1eb2d8cf-004a-4a6a-9cb2-627691bf741e?platform=hosted
-    target: _blank
-store:
-  title: Aerial Edge Clothing Store
-  body: Keep someone warm with one of our cozy hoodies, or look at our circus training clothing line
-  image: /assets/images/Hoodie1.jpg
-  button:
-    text: Buy a Hoodie
-    url: https://store.aerialedge.co.uk/
     target: _blank
 program_features:
   - small_title: Group and Partner Acro, Acrobatics & Trampolining
